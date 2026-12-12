@@ -56,14 +56,14 @@
 
   .top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink); text-decoration: none; }
-  .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  .brand img { width: 32px; height: 32px; }
   .pp-langs { color: var(--dim); font-size: 14px; margin-bottom: 14px; text-align: center; }
   .doc + .doc { margin-top: 20px; }
   .doc h3 { font-size: 26px; margin-bottom: 8px; }
   .doc[id] { scroll-margin-top: 24px; }
 
   .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; padding: 24px 0 64px; }
-  .hero-text .app-icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 14px 40px var(--shadow); margin-bottom: 26px; }
+  .hero-text .app-icon { width: 104px; height: 104px; filter: drop-shadow(0 12px 24px var(--shadow)); margin-bottom: 22px; }
   .badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
            background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-size: 14px; font-weight: 600; }
   h1 { font-size: clamp(48px, 7vw, 76px); line-height: 1; font-weight: 700; letter-spacing: -0.015em; margin: 18px 0 0; }
@@ -72,6 +72,8 @@
            background: var(--ink); color: var(--bg); font-weight: 600; box-shadow: 0 10px 28px var(--shadow); }
   .store svg { width: 18px; height: 18px; fill: currentColor; }
   .devices { display: block; margin-top: 14px; color: var(--dim); font-size: 14px; }
+  .langnow { display: inline-block; margin-top: 10px; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+             color: var(--dim); background: color-mix(in srgb, var(--ink) 6%, transparent); }
 
   /* телефон с книгой */
   .stage { position: relative; display: flex; justify-content: center; }
@@ -180,17 +182,18 @@
 <div class="hero-bg">
   <div class="wrap">
     <nav class="top">
-      <a class="brand" href="/"><picture><source srcset="/icon-dark-256.png" media="(prefers-color-scheme: dark)"><img src="/icon-256.png" alt=""></picture>Aloud Books</a>
+      <a class="brand" href="/"><picture><source srcset="/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="/logo.png" alt=""></picture>Aloud Books</a>
     </nav>
 
     <div class="hero">
       <div class="hero-text">
-        <picture><source srcset="/icon-dark-256.png" media="(prefers-color-scheme: dark)"><img class="app-icon" src="/icon-256.png" alt="" width="96" height="96"></picture><br>
+        <picture><source srcset="/logo-dark.png" media="(prefers-color-scheme: dark)"><img class="app-icon" src="/logo.png" alt="" width="104" height="104"></picture><br>
         <span class="badge">✦ On-device AI</span>
         <h1 class="serif">Aloud Books</h1>
         <p class="tagline">Read books aloud. AI listens and scores every sound in real time.</p>
         <span class="store"><svg viewBox="0 0 17 20" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>Coming soon to the App Store</span>
         <span class="devices">iPhone and iPad · iOS 26 or later</span>
+        <span class="langnow">Reading aloud is in English for now. More languages are coming.</span>
         <div class="legend"><span><i class="dot" style="background:var(--good)"></i>Good</span><span><i class="dot" style="background:var(--almost)"></i>Almost</span><span><i class="dot" style="background:var(--bad)"></i>Needs work</span></div>
       </div>
 
@@ -219,7 +222,7 @@
     <h2 class="serif">What it is</h2>
     <p class="lead">Aloud Books is a book reader for reading aloud. Open a book, tap <b>Read Aloud</b> and read the page: AI models follow your voice and colour each word as you go, scoring every sound in real time, right on your iPhone or iPad.</p>
     <p class="lead">Tap any word to hear the reference pronunciation by a neural voice, play your own recording next to it and see which sound didn’t work. Select a phrase to listen to it or repeat it after the reference.</p>
-    <p class="note">Pronunciation scoring works for books in English, with American English as the reference.</p>
+    <p class="note">Reading aloud is in English for now, with American English as the reference. More languages are coming.</p>
     </div>
   </section>
 
@@ -255,6 +258,7 @@
     </div>
     <p>Full Access includes real-time AI pronunciation scoring, the reference pronunciation of any word, your recording next to the reference, and repeating words and phrases.</p>
     <p class="free">All other features are free.</p>
+    <p class="note">Reading aloud is in English for now. More languages are coming.</p>
     <p class="fine">Prices are for the eurozone and may differ in other countries. Payment is handled by the App Store. A subscription renews automatically unless it is cancelled at least 24 hours before the end of the current period. You can manage or cancel it in the Settings app → your name → Subscriptions.</p>
   </section>
 
@@ -335,7 +339,7 @@
     <p>Found a bug, have a question or an idea? Write to <a href="mailto:aloud@nsergeevich.com">aloud@nsergeevich.com</a>: a person reads every message and replies within a few days. The quickest way is in the app: Settings → About → Write to the Developer. The message then includes the app version, iOS version and device model.</p>
     <div class="faq">
       <details><summary>How do I add a book?</summary><p>Tap <b>Add Book</b> in the library and choose an EPUB file, or open an EPUB from Files, Mail or Safari with Aloud Books. Books with DRM can’t be opened.</p></details>
-      <details><summary>Why is Read Aloud unavailable in a book?</summary><p>Pronunciation scoring works for books in English. For other books the app shows the reason below the page.</p></details>
+      <details><summary>Why is Read Aloud unavailable in a book?</summary><p>Reading aloud is in English for now; more languages are coming. For books in other languages the app shows the reason below the page.</p></details>
       <details><summary>How do I restore a purchase?</summary><p>Settings → Full Access → Restore Purchases, signed in with the same Apple Account.</p></details>
       <details><summary>How do I cancel a subscription?</summary><p>Settings → Full Access → Manage Subscription in the app, or the Settings app → your name → Subscriptions.</p></details>
       <details><summary>How do I delete my recordings?</summary><p>Settings → Data: all recordings or the recordings of one book.</p></details>
